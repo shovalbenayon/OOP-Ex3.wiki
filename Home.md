@@ -9,4 +9,8 @@ Welcome to the My Maze Of Waze wiki!
 
 <img width="751" alt="‏‏לכידה" src="https://user-images.githubusercontent.com/57687222/72684124-7e0ea700-3ae6-11ea-9b0d-b14a0b93c143.PNG">
 
+_**The best scenarios:**_
+
+<img width="155" alt="ביאור 2020-01-19 224327" src="https://user-images.githubusercontent.com/57687222/72688154-351e1900-3b0d-11ea-8328-4ef06d0d200e.png">
+ 
 
