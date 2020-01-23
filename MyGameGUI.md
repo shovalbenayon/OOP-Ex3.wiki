@@ -52,3 +52,15 @@ _Getting the minimum and maximum of X and Y :_
 
 <img width="751" alt="‏‏לכידה" src="https://user-images.githubusercontent.com/57687222/72686626-56780880-3aff-11ea-872e-fe86ffccaee3.PNG">
 
+_**By clicking the Data Base button, the following options are showen**_
+
+* "Global ranking" - by inserting level , the gui showing you your position in the table of from all players.
+* "Best ranking levels" - draw in a new frame a table that contains your best score for every level.
+* "My Level" - the higher level that user succeed reaching.
+* "My Totals games in the server" - the number of total games that a user played.
+* "My data base" -user has all of the games played, including the score, the time played, the number of steps, and the step. Notice that the table is loading for a few minutes. **Don't give up!**
+* 
+
+<img width="754" alt="לחכד" src="https://user-images.githubusercontent.com/57687222/73012385-dd3e2580-3e1e-11ea-939a-f2fccc704c4b.png">
+
+
