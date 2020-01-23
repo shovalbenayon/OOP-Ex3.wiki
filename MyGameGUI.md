@@ -59,7 +59,6 @@ _**By clicking the Data Base button, the following options are showen**_
 * "My Level" - the higher level that user succeed reaching.
 * "My Totals games in the server" - the number of total games that a user played.
 * "My data base" -user has all of the games played, including the score, the time played, the number of steps, and the step. Notice that the table is loading for a few minutes. **Don't give up!**
-* 
 
 <img width="754" alt="לחכד" src="https://user-images.githubusercontent.com/57687222/73012385-dd3e2580-3e1e-11ea-939a-f2fccc704c4b.png">
 
